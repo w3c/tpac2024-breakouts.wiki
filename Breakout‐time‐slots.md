@@ -4,6 +4,8 @@
 
 # Time slots
 
+NOTE: Some W3C30 events will take place on Wednesday, probably starting around 5pm.
+
 NOTE: These are from 2023 and will be adjusted for 2024.
 
 |Start|Duration|Activity|
