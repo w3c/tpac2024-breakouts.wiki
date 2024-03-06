@@ -240,7 +240,8 @@ Room name, zoom, and other information about your breakout session tomorrow is a
 
 Before your session:
 
-* Please add to your GitHub session description any links you have to an agenda and/or slides.
+* Please add to your GitHub session description any links you have to an agenda and/or slides. For instructions on how to edit a session description, see:<br/>
+  https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs#how-to-update-a-session-description
 * If no session Chair will be in-person at TPAC, please let us know by responding privately to this message.
 * The meeting planners will arrange for minutes bots (zakim and rrsagent) to be up and running in the IRC channel named in your session description before your session starts. You will find there a default agenda (created with agenda+) that you can adjust as needed. For more on Zakim, see:<br/>
 https://www.w3.org/2001/12/zakim-irc-bot.html
@@ -273,7 +274,8 @@ Dear TPAC Breakout Chairs,
 
 Thank you for running a TPAC breakout session [1]. We would like to make it easy for the people who participated in your breakout and the broader W3C community to find out how it went. To that end:
 
-* Please update your session description on GitHub with links to any minutes, notes, slides, or other materials. Alternatively, you can send them to us and we will update your session.
+* Please update your session description on GitHub with links to any minutes, notes, slides, or other materials. Alternatively, you can send them to us and we will update your session. For instructions on how to edit a session description, see:<br/>
+  https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs#how-to-update-a-session-description
 
 * Please make sure your meeting materials are publicly available and can be easily archived. Where possible, we will copy meeting materials to w3.org for posterity.
 
