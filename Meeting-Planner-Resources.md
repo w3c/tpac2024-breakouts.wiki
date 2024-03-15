@@ -25,6 +25,7 @@ NOTE: All this information was from 2023 and will be updated for 2024.
   * Share with Team to detect any comments. 
 * 11 September
   * Announce [Stable breakout schedule available](#stable-breakout-schedule-available)
+  * Ask Team to sign up for any sessions (as assignees in the issues)
 * 12 September
   * Announce [Reminder about key breakout session actions](#reminder-about-key-breakout-session-actions)
 * 13 September: Breakouts
