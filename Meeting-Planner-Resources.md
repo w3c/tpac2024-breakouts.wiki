@@ -34,7 +34,7 @@
 # Communications
 
 ## Call for TPAC Breakouts
-**From**: Ian<br/>
+**From**: Marcomm, Ian<br/>
 **Date**: 10 June 2024<br/>
 **Subject**: Call for TPAC 2024 Breakout Sessions<br/>
 **To**: chairs@w3.org<br/>
@@ -86,7 +86,7 @@ Ian and François
 [2] https://www.w3.org/calendar/tpac2024/breakout-sessions/
 
 ## Reminder of Call for TPAC Breakouts
-**From**: Ian<br/>
+**From**: Marcomm, Ian<br/>
 **Date**: 7 August 2024<br/>
 **Subject**: Reminder of Call for TPAC 2024 Breakout Sessions (before 15 September)<br/>
 **To**: chairs@w3.org
@@ -117,7 +117,6 @@ Upcoming schedule:
 * 24 September: Announcement with reminder of key actions during your session
 * 25 September: Day of your session
 
-
 Please [contact François Daoust and Ian Jacobs](mailto:ij@w3.org,fd@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202024%20Breakout%20sessions) with any questions about the organization of TPAC breakouts.
 
 For other questions about TPAC, please write to <[w3t-tpregister@w3.org](mailto:w3t-tpregister@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202024%20Breakout%20sessions)>.
@@ -128,7 +127,7 @@ Ian and François
 [1] https://www.w3.org/2024/09/TPAC/
 
 ## Second Reminder of Call for TPAC Breakouts
-**From**: Ian<br/>
+**From**: Marcomm, Ian<br/>
 **Date**: 9 September 2024<br/>
 **Subject**: Two Weeks Left to propose a TPAC Breakout Session<br/>
 **To**: chairs@w3.org
@@ -167,6 +166,7 @@ Ian and François
 
 ## Draft breakout schedule available
 
+**From**: Ian<br/>
 **Date**: 19 September 2024<br/>
 **Subject**: Draft schedule for TPAC 2024 breakout sessions<br/>
 **Bcc**: TPAC Breakout Session Chairs (Emails available via breakout repo tool)
