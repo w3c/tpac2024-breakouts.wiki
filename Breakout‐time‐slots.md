@@ -1,6 +1,6 @@
 # Breakout rooms
 
-* We are aiming for 12 breakout rooms (tentatively).
+* We are aiming for 11-12 breakout rooms (tentatively).
 
 # Time slots
 
