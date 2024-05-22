@@ -18,5 +18,5 @@ NOTE: Some W3C30 events will take place on Wednesday, probably starting around 5
 |14:30|30|Break|
 |15:00|60|**Session 5**|
 |16:00|15|Walk|
-|16:15|60|**Session 5**|
-|17:30|150|Reception|
+|16:15|45|**Session 5**|
+|17:30|150|Plenary|
