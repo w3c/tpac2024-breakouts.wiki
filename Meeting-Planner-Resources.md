@@ -3,36 +3,36 @@ NOTE: All this information was from 2023 and will be updated for 2024.
 
 # Calendar 
 
-* 14 June: 
+* 1 June 
   * Registration opens
-* 27 June:
-  * At Strategy call raise topic of breakouts and role of Strategy team surfacing hot topics.
-* 28 June:
+* 10 June
   * [Call for TPAC Breakouts](#call-for-tpac-breakouts)
   * FOR 2024: Seek volunteers to be buddies for first-time session chairs.
-* 26 July:
+* 11 June
+  * At Strategy call raise topic of breakouts and role of Strategy team surfacing hot topics.
+* 7 August
   * [Reminder of Call for TPAC Breakouts](#reminder-of-call-for-tpac-breakouts)
-* 28 August:
+* 9 September
   * [Second Reminder of Call for TPAC Breakouts](#second-reminder-of-call-for-tpac-breakouts)
-* 3 September
+* 15 September
   * Deadline for submitting initial list of proposals.
-* 4 September
+  * Ask Team to sign up for any sessions (as assignees in the issues)
+* 16 September
   * Review sessions (e.g., to see whether all session chairs have registered)
   * Assign initial list to a grid and add to calendar.
   * Determine tracks and label sessions accordingly. Share list of tracks with W3C staff.
-* 7 September
+* 19 September
   * Announce [Draft breakout schedule available](#draft-breakout-schedule-available)
   * Share with Team to detect any comments. 
-* 11 September
+* 23 September
   * Announce [Stable breakout schedule available](#stable-breakout-schedule-available)
-  * Ask Team to sign up for any sessions (as assignees in the issues)
-* 12 September
+* 24 September
   * Announce [Reminder about key breakout session actions](#reminder-about-key-breakout-session-actions)
-* 13 September: Breakouts
+* 25 September: Breakouts
   * Any last-minute changes (e.g., due to late-breaking proposals from the AB)
   * Join and watch #tpac-help
   * Set up IRC bots
-* 20 September:
+* 1 October:
   * [Post-TPAC thank you and request for minutes](#post-tpac-thank-you-and-request-for-minutes)
 
 # Communications
