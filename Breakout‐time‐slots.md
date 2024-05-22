@@ -4,8 +4,6 @@
 
 # Time slots
 
-NOTE: Some W3C30 events will take place on Wednesday, probably starting around 5pm.
-
 |Start|Duration|Activity|
 |-----|--------|--------|
 |8:30|60|**Session 1**|
@@ -19,4 +17,4 @@ NOTE: Some W3C30 events will take place on Wednesday, probably starting around 5
 |15:00|60|**Session 5**|
 |16:00|15|Walk|
 |16:15|45|**Session 6**|
-|17:30|150|Plenary|
+|17:30|150|Plenary / W3C30|
