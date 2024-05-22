@@ -4,7 +4,6 @@
   * Registration opens
 * 10 June
   * [Call for TPAC Breakouts](#call-for-tpac-breakouts)
-  * FOR 2024: Seek volunteers to be buddies for first-time session chairs.
 * 11 June
   * At Strategy call raise topic of breakouts and role of Strategy team surfacing hot topics.
 * 7 August
