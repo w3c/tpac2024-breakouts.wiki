@@ -11,7 +11,7 @@
 * 9 September
   * [Second Reminder of Call for TPAC Breakouts](#second-reminder-of-call-for-tpac-breakouts)
 * 15 September
-  * Deadline for submitting initial list of proposals.
+  * Deadline for submitting proposals.
   * Ask Team to sign up for any sessions (as assignees in the issues)
 * 16 September
   * Review sessions (e.g., to see whether all session chairs have registered)
