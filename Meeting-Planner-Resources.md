@@ -46,7 +46,7 @@
 
 Dear Chairs / Advisory Committee Representative, 
 
-We look forward to seeing you soon in California for TPAC 2024 [1].
+We look forward to seeing you in California for TPAC 2024 [1].
 
 On Wednesday, 25 September, we will hold our customary breakouts day, where TPAC participants determine the agenda and facilitate breakout sessions. These breakout sessions provide opportunities to introduce, discuss, and receive feedback on new topics that fall outside of the boundaries of existing W3C groups.
 
