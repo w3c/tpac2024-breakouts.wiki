@@ -34,13 +34,10 @@
 # Communications
 
 ## Call for TPAC Breakouts
-**From**: Marcomm, Ian<br/>
 **Date**: 17 June 2024<br/>
 **Subject**: Call for TPAC 2024 Breakout Sessions<br/>
-**To**: chairs@w3.org<br/>
 **Cc**: w3t-tpregister@w3.org
 
-> Other copies of this message:
 > * Marcomm will send to w3c-ac-members, chairs
 
 Dear Chairs / Advisory Committee Representative, 
@@ -84,14 +81,11 @@ Ian and François
 [2] https://www.w3.org/calendar/tpac2024/breakout-sessions/
 
 ## Reminder of Call for TPAC Breakouts
-**From**: Marcomm, Ian<br/>
 **Date**: 7 August 2024<br/>
 **Subject**: Reminder of Call for TPAC 2024 Breakout Sessions (before 15 September)<br/>
-**To**: chairs@w3.org
 
-> Other copies of this message:
+> * Marcomm will send to w3c-ac-members, chairs
 > * Ian will also send to Registrants in bcc; include apology for multiple copies.
-> * Marcomm will send to w3c-ac-members
 
 Dear Chairs / Advisory Committee Representative / TPAC Registrants, 
 
@@ -125,14 +119,12 @@ Ian and François
 [1] https://www.w3.org/2024/09/TPAC/
 
 ## Second Reminder of Call for TPAC Breakouts
-**From**: Marcomm, Ian<br/>
 **Date**: 9 September 2024<br/>
 **Subject**: Two Weeks Left to propose a TPAC Breakout Session<br/>
-**To**: chairs@w3.org
 
 > Other copies of this message:
+> * Marcomm will send to w3c-ac-members, chairs
 > * Ian will also send to Registrants in bcc; include apology for multiple copies.
-> * Marcomm will send to w3c-ac-members
 
 Dear Chairs / Advisory Committee Representative / TPAC Registrants, 
 
