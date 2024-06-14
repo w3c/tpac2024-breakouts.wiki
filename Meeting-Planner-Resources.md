@@ -35,7 +35,7 @@
 
 ## Call for TPAC Breakouts
 **From**: Marcomm, Ian<br/>
-**Date**: 10 June 2024<br/>
+**Date**: 17 June 2024<br/>
 **Subject**: Call for TPAC 2024 Breakout Sessions<br/>
 **To**: chairs@w3.org<br/>
 **Cc**: w3t-tpregister@w3.org
