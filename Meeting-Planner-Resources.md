@@ -72,8 +72,7 @@ To propose a session:<br/>
 
 We would like to receive all breakout session proposals no later than 15 September. 
 
-Once we have scheduled sessions, they will appear in the TPAC breakout calendar:<br/>
-  https://www.w3.org/calendar/tpac2024/breakout-sessions/
+Once we have scheduled sessions, they will appear in the TPAC 2024 breakout calendar [2].
 
 Please [contact François Daoust and Ian Jacobs](mailto:ij@w3.org,fd@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202024%20Breakout%20sessions) with any questions about the organization of TPAC breakouts.
 
