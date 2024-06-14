@@ -56,7 +56,7 @@ Once again this year:
 * All breakout sessions will have both a physical and a virtual component: a room in the event venue with Zoom teleconference support. Zoom information will be available from the TPAC breakout calendar.
 * Breakouts that are public (the default) will be open to anyone to join remotely, free of charge, without a TPAC registration.
 
-This year we have space for more than 60 sessions between 8:30am and 5:00pm local time (along with breaks and lunch).
+This year we have space for more than 60 sessions between 8:30am and 5:15pm local time (along with breaks and lunch).
 
 If you have experience with TPAC breakouts and would like to be a
 "buddy" for a first-time breakout organizer, please let us know.
