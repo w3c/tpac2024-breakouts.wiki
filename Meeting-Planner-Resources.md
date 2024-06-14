@@ -41,8 +41,7 @@
 **Cc**: w3t-tpregister@w3.org
 
 > Other copies of this message:
-> * Ian will also send to Registrants; include apology for multiple copies.
-> * Marcomm will send to w3c-ac-members
+> * Marcomm will send to w3c-ac-members, chairs
 
 Dear Chairs / Advisory Committee Representative, 
 
