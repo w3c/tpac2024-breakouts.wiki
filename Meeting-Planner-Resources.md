@@ -31,6 +31,10 @@
 * 1 October:
   * [Post-TPAC thank you and request for minutes](#post-tpac-thank-you-and-request-for-minutes)
 
+# Breakout buddy volunteers
+
+* Wendy Reid
+
 # Communications
 
 ## Call for TPAC Breakouts
