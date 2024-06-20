@@ -21,7 +21,6 @@
 
 ## Options
 
-<div style="float:left;margin-right: 2em">
 |Start|Duration|Activity|
 |-----|--------|--------|
 |8:00|60|**Session 1**|
@@ -41,7 +40,6 @@
 |18:10|60|W3C@30 plenary|
 |19:10|20|Short break/walk|
 |19:30|240|W3C@30 gala|
-</div>
 
 |Start|Duration|Activity|
 |-----|--------|--------|
