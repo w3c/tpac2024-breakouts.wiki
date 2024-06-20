@@ -19,7 +19,7 @@
 |16:15|60|**Session 6**|
 |18:00|240|Plenary / W3C30|
 
-## Option with plenary
+## Option 1 with plenary
 
 |Start|Duration|Activity|
 |-----|--------|--------|
