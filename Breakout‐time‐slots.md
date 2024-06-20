@@ -18,3 +18,25 @@
 |16:00|15|Walk|
 |16:15|60|**Session 6**|
 |18:00|240|Plenary / W3C30|
+
+## Option with plenary
+
+|Start|Duration|Activity|
+|-----|--------|--------|
+|8:00|60|**Session 1**|
+|9:00|30|Break|
+|09:30|60|**Session 2**|
+|10:30|15|Walk|
+|10:45|60|**Session 3**|
+|11:45|75|Lunch|
+|13:00|60|**Session 4**|
+|14:00|30|Break|
+|14:30|60|**Session 5**|
+|15:30|15|Walk|
+|15:45|60|**Session 6**|
+|16:45|15|Walk|
+|17:00|60|AC meeting plenary|
+|18:00|10|Short break|
+|18:10|60|W3C@30 plenary|
+|19:10|20|Short break/walk|
+|19:30|240|W3C@30 gala|
