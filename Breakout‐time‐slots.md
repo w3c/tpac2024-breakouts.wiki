@@ -17,7 +17,10 @@
 |15:00|60|**Session 5**|
 |16:00|15|Walk|
 |16:15|60|**Session 6**|
-|18:00|240|Plenary / W3C30|
+|18:00|60|W3C@30 talks|
+|19:00|15|Short break/walk|
+|19:00|150|W3C@30 gala|
+
 
 ## Alternative ideas to include a plenary AC meeting
 
@@ -39,9 +42,9 @@
 |16:45|15|Walk|
 |17:00|60|**Session 6**|
 |18:00|15|Short break|
-|18:15|60|W3C@30 plenary|
+|18:15|60|W3C@30 talks|
 |19:15|15|Short break/walk|
-|19:30|240|W3C@30 gala|
+|19:30|150|W3C@30 gala|
 
 ### Earlier start of day for breakouts
 
@@ -61,9 +64,9 @@
 |16:45|15|Walk|
 |17:00|60|AC meeting plenary|
 |18:00|10|Short break|
-|18:10|60|W3C@30 plenary|
+|18:10|60|W3C@30 talks|
 |19:10|20|Short break/walk|
-|19:30|240|W3C@30 gala|
+|19:30|150|W3C@30 gala|
 
 ### Same start of day for breakouts; shorter lunch / shorter last session
 
@@ -83,6 +86,6 @@
 |16:45|15|Walk|
 |17:00|60|AC meeting plenary|
 |18:00|10|Short break|
-|18:10|60|W3C@30 plenary|
+|18:10|60|W3C@30 talks|
 |19:10|20|Short break/walk|
-|19:30|240|W3C@30 gala|
+|19:30|150|W3C@30 gala|
