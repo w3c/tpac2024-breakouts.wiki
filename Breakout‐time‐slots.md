@@ -21,6 +21,8 @@
 
 ## Alternative ideas to include a plenary AC meeting
 
+### AC plenary at start of day (preferred by organizers)
+
 |Start|Duration|Activity|
 |-----|--------|--------|
 |8:00|60|AC Plenary|
@@ -35,14 +37,13 @@
 |15:30|15|Walk|
 |15:45|60|**Session 5**|
 |16:45|15|Walk|
-|17:00|60|**Session 5**|
+|17:00|60|**Session 6**|
 |18:00|15|Short break|
 |18:15|60|W3C@30 plenary|
 |19:15|15|Short break/walk|
 |19:30|240|W3C@30 gala|
 
-
-### Earlier start
+### Earlier start of day for breakouts
 
 |Start|Duration|Activity|
 |-----|--------|--------|
@@ -64,7 +65,7 @@
 |19:10|20|Short break/walk|
 |19:30|240|W3C@30 gala|
 
-### Shorter lunch / shorter last session
+### Same start of day for breakouts; shorter lunch / shorter last session
 
 |Start|Duration|Activity|
 |-----|--------|--------|
