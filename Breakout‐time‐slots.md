@@ -19,8 +19,9 @@
 |16:15|60|**Session 6**|
 |18:00|240|Plenary / W3C30|
 
-## Option 1 with plenary
+## Options
 
+<div style="float:left;margin-right: 2em">
 |Start|Duration|Activity|
 |-----|--------|--------|
 |8:00|60|**Session 1**|
@@ -40,8 +41,7 @@
 |18:10|60|W3C@30 plenary|
 |19:10|20|Short break/walk|
 |19:30|240|W3C@30 gala|
-
-## Option 2 with plenary
+</div>
 
 |Start|Duration|Activity|
 |-----|--------|--------|
