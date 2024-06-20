@@ -19,7 +19,7 @@
 |16:15|60|**Session 6**|
 |18:00|60|W3C@30 talks|
 |19:00|15|Short break/walk|
-|19:00|150|W3C@30 gala|
+|19:15|150|W3C@30 gala|
 
 
 ## Alternative ideas to include a plenary AC meeting
