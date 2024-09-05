@@ -124,7 +124,7 @@ Ian and François
 
 ## Second Reminder of Call for TPAC Breakouts
 **Date**: 9 September 2024<br/>
-**Subject**: Two Weeks Left to propose a TPAC Breakout Session<br/>
+**Subject**: One Week Left to propose a TPAC Breakout Session<br/>
 
 > Other copies of this message:
 > * Marcomm will send to w3c-ac-members, chairs
@@ -132,7 +132,7 @@ Ian and François
 
 Dear Chairs / Advisory Committee Representative / TPAC Registrants, 
 
-TPAC 2024 [1] is just 2 weeks away! If you plan to propose a breakout
+TPAC 2024 [1] is just two weeks away! If you plan to propose a breakout
 session, please do so before 15 September.
 
 We have already received around 50 proposals:<br/>
