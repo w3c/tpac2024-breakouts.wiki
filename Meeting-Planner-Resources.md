@@ -135,7 +135,7 @@ Dear Chairs / Advisory Committee Representative / TPAC Registrants,
 TPAC 2024 [1] is just 2 weeks away! If you plan to propose a breakout
 session, please do so before 15 September.
 
-We have already received NN proposals:<br/>
+We have already received around 50 proposals:<br/>
    https://github.com/w3c/tpac2024-breakouts/issues
 
 If any of those sessions are of particular interest to you, we encourage you to express support through GitHub emojis.
