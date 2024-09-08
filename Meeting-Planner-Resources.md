@@ -17,6 +17,7 @@
   * Review sessions (e.g., to see whether all session chairs have registered)
   * Assign initial list to a grid and add to calendar.
   * Determine tracks and label sessions accordingly. Share list of tracks with W3C staff.
+  * Secure zoom links
 * 19 September
   * Announce [Draft breakout schedule available](#draft-breakout-schedule-available)
   * Share with Team to detect any comments. 
