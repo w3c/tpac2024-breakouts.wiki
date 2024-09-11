@@ -13,7 +13,7 @@
 * 15 September
   * Deadline for submitting proposals.
   * Ask Team to sign up for any sessions (as assignees in the issues)
-* 16 September
+* 18 September
   * Review sessions (e.g., to see whether all session chairs have registered)
   * Assign initial list to a grid and add to calendar.
   * Determine tracks and label sessions accordingly. Share list of tracks with W3C staff.
