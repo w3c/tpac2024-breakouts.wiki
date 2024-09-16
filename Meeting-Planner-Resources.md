@@ -14,13 +14,13 @@
   * Determine tracks and label sessions accordingly. Share list of tracks with W3C staff.
 * 15 September
   * Deadline for submitting proposals.
-* 18 September
+* 16 September
   * Review sessions (e.g., to see whether all session chairs have registered)
   * Assign initial list to a grid and add to calendar.
-  * Secure zoom links
-  * Ask Team to sign up for any sessions (as assignees in the issues)
+  * Share with Team to detect any comments and ask Team to sign up for any sessions (as assignees in the issues)
   * Announce [Draft breakout schedule available](#draft-breakout-schedule-available)
-  * Share with Team to detect any comments. 
+* 22 September
+  * Add zoom links to stable schedule
 * 23 September
   * Announce [Stable breakout schedule available](#stable-breakout-schedule-available)
 * 24 September
