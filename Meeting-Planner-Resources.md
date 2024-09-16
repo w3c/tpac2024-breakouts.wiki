@@ -182,7 +182,7 @@ By 25 September, please:
    https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs#preparation-for-the-session
  * Add to your GitHub session any links to the agenda and/or slides.
 
-Remote participation will be possible for all breakout sessions. Zoom information (and room information) will be added to the TPAC calendar [1] at the beginning of TPAC week.
+Remote participation will be possible for all breakout sessions. Zoom information will be added to the TPAC calendar [1] at the beginning of TPAC week.
 
 A slide template is available if you wish to use it:<br/>
 https://www.w3.org/2024/Talks/TPAC/Templates/
