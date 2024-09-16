@@ -173,7 +173,7 @@ We're pleased to announce a DRAFT schedule for TPAC breakout sessions, available
 * Summary (as a grid in wide screens): https://www.w3.org/2024/09/TPAC/breakouts.html#grid<br/>
 * Detailed listing: https://www.w3.org/2024/09/TPAC/breakouts.html#intro
 
-By 22 September (and as soon as you can), please:
+By 21 September (and as soon as you can), please:
  * Check the slot(s) assigned for your session. If you cannot live with it, please let us know.<br/>
  * If no session Chair will be in-person at TPAC, let us know either in your session proposal or by responding privately to this message.
 
@@ -188,7 +188,7 @@ https://www.w3.org/2024/Talks/TPAC/Templates/
 Note: We have created several "tracks" for thematically related sessions. For a given track, no two sessions are scheduled in the same time slot, except where this cannot be avoided given the limited number of time slots.
 
 Upcoming schedule:
-* 19 September: Announcement of stable breakout calendar. Room name and Zoom information will be available in the TPAC breakout calendar.
+* 23 September: Announcement of stable breakout calendar. Room name and Zoom information will be available in the TPAC breakout calendar.
 * 24 September: Announcement with reminder of key actions during your session
 * 25 September: Day of your session
 
