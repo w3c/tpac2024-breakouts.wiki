@@ -19,7 +19,6 @@
   * Assign initial list to a grid and add to calendar.
   * Secure zoom links
   * Ask Team to sign up for any sessions (as assignees in the issues)
-* 19 September
   * Announce [Draft breakout schedule available](#draft-breakout-schedule-available)
   * Share with Team to detect any comments. 
 * 23 September
