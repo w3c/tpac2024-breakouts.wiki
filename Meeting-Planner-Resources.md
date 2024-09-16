@@ -188,7 +188,7 @@ https://www.w3.org/2024/Talks/TPAC/Templates/
 Note: We have created several "tracks" for thematically related sessions. For a given track, no two sessions are scheduled in the same time slot, except where this cannot be avoided given the limited number of time slots.
 
 Upcoming schedule:
-* 23 September: Announcement of stable breakout calendar. Room name and Zoom information will be available in the TPAC breakout calendar.
+* 23 September (approximately): Announcement of stable breakout calendar. Room name and Zoom information will be available in the TPAC breakout calendar.
 * 24 September: Announcement with reminder of key actions during your session
 * 25 September: Day of your session
 
