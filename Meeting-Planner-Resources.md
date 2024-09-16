@@ -162,7 +162,7 @@ Ian and François
 ## Draft breakout schedule available
 
 **From**: Ian<br/>
-**Date**: 19 September 2024<br/>
+**Date**: 16 September 2024<br/>
 **Subject**: Draft schedule for TPAC 2024 breakout sessions<br/>
 **Bcc**: TPAC Breakout Session Chairs (Emails available via breakout repo tool)
 
