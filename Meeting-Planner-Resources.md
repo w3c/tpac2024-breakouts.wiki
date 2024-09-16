@@ -180,7 +180,7 @@ By 21 September (and as soon as you can), please:
 By 25 September, please:
  * Prepare for your session:<br/>
    https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs#preparation-for-the-session
- * Add to your GitHub session description any links to the agenda and/or slides. Please only add links to your session description. You can use an issue comment for agenda details (and link to it from the session description).
+ * Add to your GitHub session any links to the agenda and/or slides.
 
 A slide template is available if you wish to use it:<br/>
 https://www.w3.org/2024/Talks/TPAC/Templates/
