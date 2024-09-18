@@ -23,6 +23,7 @@
   * Announce [Draft breakout schedule available](#draft-breakout-schedule-available)
 * 22 September
   * Add zoom links to stable schedule
+  * Change calendar entries to confirmed
 * 23 September
   * Announce [Stable breakout schedule available](#stable-breakout-schedule-available)
 * 24 September
