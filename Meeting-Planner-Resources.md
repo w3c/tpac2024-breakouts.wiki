@@ -49,7 +49,10 @@ Dear Chairs / Advisory Committee Representative,
 
 We look forward to seeing you in California for TPAC 2024 [1].
 
-On Wednesday, 25 September, we will hold our customary breakouts day, where TPAC participants determine the agenda and facilitate breakout sessions. These breakout sessions provide opportunities to introduce, discuss, and receive feedback on new topics that fall outside of the boundaries of existing W3C groups.
+On Wednesday, 25 September, we will hold our customary breakouts day, where TPAC participants determine the agenda and facilitate breakout sessions. These breakout sessions provide opportunities to introduce, discuss, and receive feedback on new topics that fall outside of the boundaries of existing W3C groups. 
+
+ADD NEXT TIME:
+We ask that groups not use breakout sessions as extra time for their own meeting agendas. Group meetings should be scheduled on the other days of TPAC week. 
 
 Once again this year:
 
