@@ -24,7 +24,6 @@
 * 22 September
   * Add zoom links to stable schedule
   * Change calendar entries to confirmed
-* 23 September
   * Announce [Stable breakout schedule available](#stable-breakout-schedule-available)
 * 24 September
   * Announce [Reminder about key breakout session actions](#reminder-about-key-breakout-session-actions)
