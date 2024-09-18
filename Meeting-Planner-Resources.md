@@ -6,6 +6,7 @@
   * Registration opens
 * 17 June
   * [Call for TPAC Breakouts](#call-for-tpac-breakouts)
+  * Start looking at session proposals to determine if they are "out of scope" because they look like meeting agenda items.
 * 7 August
   * [Reminder of Call for TPAC Breakouts](#reminder-of-call-for-tpac-breakouts)
 * 9 September
