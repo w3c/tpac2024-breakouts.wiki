@@ -28,7 +28,7 @@
 * 24 September
   * Announce [Reminder about key breakout session actions](#reminder-about-key-breakout-session-actions)
 * 25 September: Breakouts
-  * Any last-minute changes (e.g., due to late-breaking proposals from the AB)
+  * Any last-minute changes?
   * Join and watch #tpac-help
   * Set up IRC bots
 * 1 October:
