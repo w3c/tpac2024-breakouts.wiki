@@ -226,8 +226,6 @@ which we will update in case of any changes:<br/>
 
 Please do not share zoom links on social media (to avoid unwanted disruptions).
 
-Note: We have created several "tracks" for thematically related sessions. For a given track, no two sessions are scheduled in the same time slot, except where this cannot be avoided given the limited number of time slots.
-
 The timing of breaks and lunches is slightly different than other days of TPAC 2024, please see:<br/>
  https://www.w3.org/2024/09/TPAC/schedule.html#wednesday
 
@@ -247,6 +245,8 @@ Dear TPAC Breakout Session Chairs,
 
 Room name, zoom, and other information about your breakout session tomorrow is available in the TPAC breakout calendar:<br/>
   https://www.w3.org/calendar/tpac2024/breakout-sessions/
+
+Thank you again for organization a session. We ask that you endeavor create an agenda that it is of interest to the broader TPAC community.
 
 Before your session:
 
