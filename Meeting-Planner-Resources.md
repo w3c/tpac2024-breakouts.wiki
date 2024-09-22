@@ -220,6 +220,8 @@ We're pleased to announce a stable schedule for Wednesday TPAC breakout sessions
 * Summary (alphabetical order or grid format depending on browser window width): https://www.w3.org/2024/09/TPAC/breakouts.html#grid<br/>
 * Detailed listing: https://www.w3.org/2024/09/TPAC/breakouts.html#intro
 
+Please note that we rescheduled a few sessions to accommodate some additional requests. 
+
 For session details (including room name and zoom information), please subscribe to the breakout session calendar,
 which we will update in case of any changes:<br/>
   https://www.w3.org/calendar/tpac2024/breakout-sessions/
