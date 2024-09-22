@@ -215,7 +215,7 @@ Ian and François
 
 Dear TPAC registrants,
 
-We're pleased to announce a stable schedule for Wednesday TPAC breakout sessions, available in multiple formats:
+We're pleased to announce a stable schedule for Wednesday, 25 September TPAC breakout sessions, available in multiple formats:
 
 * Summary (alphabetical order or grid format depending on browser window width): https://www.w3.org/2024/09/TPAC/breakouts.html#grid<br/>
 * Detailed listing: https://www.w3.org/2024/09/TPAC/breakouts.html#intro
