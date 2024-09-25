@@ -26,7 +26,7 @@
   * Change calendar entries to confirmed
   * Announce [Stable breakout schedule available](#stable-breakout-schedule-available)
 * 24 September
-  * Announce [Reminder about key breakout session actions](#reminder-about-key-breakout-session-actions)
+  * Announce [Reminder about key TPAC breakout session actions](#reminder-about-key-breakout-session-actions)
 * 25 September: Breakouts
   * Any last-minute changes?
   * Join and watch #tpac-help
@@ -237,7 +237,7 @@ Please review this year's health rules for attendees:<br/>
 With kind regards,<br/>
 Ian and François
 
-## Reminder about Key Breakout Session Actions
+## Reminder about Key TPAC Breakout Session Actions
 **From**: Ian<br/>
 **Date**: 24 September 2024<br/>
 **Subject**: Reminder about Key Breakout Session Actions<br/>
