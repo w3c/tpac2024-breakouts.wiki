@@ -298,7 +298,7 @@ Thank you for running a TPAC breakout session [1]. We would like to make it easy
 
 * Please **do not close** the issue associated with your session!
 
-We also welcome feedback on your experience organizing and running a breakout session so that we may continue to improve TPAC.
+We also welcome feedback on your experience organizing and running a breakout session so that we may continue to improve TPAC. You can provide feedback via the general TPAC survey or directly to us if you prefer. 
 
 Thank you!
 
