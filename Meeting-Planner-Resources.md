@@ -289,7 +289,7 @@ Thank you for running a TPAC breakout session [1]. We would like to make it easy
 * Please update your session description on GitHub with links to any minutes, notes, slides, or other materials. Alternatively, you can send them to us and we will update your session. For instructions on how to edit a session description, see:<br/>
   https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs#how-to-update-a-session-description
 
-* Please make sure your meeting materials are publicly available and can be easily archived. Where possible, we will copy meeting materials to w3.org for posterity.
+* Please make sure your meeting materials are publicly available. Where possible, we will copy meeting materials to w3.org for posterity.
 
 * If you recorded your session through Zoom, we have the recordings already and will publish them soon; once done, please help us improve the quality of the automatically generated subtitles and transcript. Please be reminded of our recording policy:<br/>
   https://github.com/w3c/tpac-breakouts/wiki/Policies#recording-sessions
