@@ -13,6 +13,7 @@
   * [Second Reminder of Call for TPAC Breakouts](#second-reminder-of-call-for-tpac-breakouts)
 * 11 September
   * Determine tracks and label sessions accordingly. Share list of tracks with W3C staff.
+  * NEXT TIME: Ask team to review proposals (e.g., to identify potential risks such as commercial sessions, opportunities to combine, etc.)
   * Review session proposals to see if any can be combined, or if they are "out of scope" because they look like group meeting agenda items.
 * 15 September
   * Deadline for submitting proposals.
